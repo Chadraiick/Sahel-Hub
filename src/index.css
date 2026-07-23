@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #050505;
+  --color-ink: #0a0a0a;
+  --color-sand: #f4efe6;
+  --color-mist: #a8a29a;
+  --color-ember: #f15a24;
+  --color-ember-deep: #d44716;
+  --color-ember-soft: #ff7a45;
+  --color-line: rgba(244, 239, 230, 0.12);
+
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-void);
+  color: var(--color-sand);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-ember) 45%, transparent);
+  color: var(--color-sand);
+}
